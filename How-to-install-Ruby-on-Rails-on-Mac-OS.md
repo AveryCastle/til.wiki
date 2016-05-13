@@ -1,0 +1,19 @@
+# How to install Ruby on Rails on Mac OS
+
+```
+$ \curl -sSL https://get.rvm.io | bash -s stable --ruby
+$ rvm install 2.3.1
+$ rvm use --default 2.3.1
+$ gem update --system
+$ gem install bundler
+$ gem install rails --pre
+```
+
+## Simple Web Server
+http://pow.cx/manual.html
+```
+$ curl get.pow.cx | sh
+$ gem install powder
+$ powder link
+$ powder open
+```
