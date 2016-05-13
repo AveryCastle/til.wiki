@@ -1,4 +1,4 @@
-# How to install Ruby on Rails on Mac OS
+## How to install Ruby on Rails on Mac OS
 
 ```
 $ \curl -sSL https://get.rvm.io | bash -s stable --ruby
