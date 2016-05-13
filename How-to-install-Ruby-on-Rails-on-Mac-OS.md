@@ -17,5 +17,5 @@ $ gem install powder
 $ powder link
 $ powder open
 ```
-http://pow.cx/manual.html
-https://github.com/rodreegez/powder/
+- http://pow.cx/manual.html
+- https://github.com/rodreegez/powder/
