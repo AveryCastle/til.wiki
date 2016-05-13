@@ -10,11 +10,12 @@ $ gem install bundler
 $ gem install rails --pre
 ```
 
-## Simple Web Server
-http://pow.cx/manual.html
+## Simple Rack Server for Mac OS
 ```
 $ curl get.pow.cx | sh
 $ gem install powder
 $ powder link
 $ powder open
 ```
+http://pow.cx/manual.html
+https://github.com/rodreegez/powder/
